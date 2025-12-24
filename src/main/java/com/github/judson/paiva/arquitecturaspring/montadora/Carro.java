@@ -49,7 +49,7 @@ public class Carro {
     public CarroStatus darIgnicao(Chave chave) {
 
         if(chave.getMontadora() != this.montadora){
-            return new CarroStatus("Nao é possivel iniciar Carro");
+            return new CarroStatus("Nao é possivel iniciar Carro com esta chave");
         }
         return new CarroStatus("Carro ligado. Rodando com motor: "+motor);
     }
