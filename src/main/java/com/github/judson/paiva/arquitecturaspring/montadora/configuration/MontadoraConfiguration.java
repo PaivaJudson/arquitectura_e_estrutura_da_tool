@@ -18,6 +18,7 @@ public class MontadoraConfiguration {
         motor.setLitragem(2.0);
         motor.setTipoMotor(TipoMotor.ASPIRADO);
         return motor;
+
     }
 
 }
